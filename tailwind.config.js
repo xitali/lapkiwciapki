@@ -31,7 +31,7 @@ export default {
         }
       },
       fontFamily: {
-        heading: ['Fredoka', 'Quicksand', 'sans-serif'],
+        heading: ['Outfit', 'Nunito', 'sans-serif'],
         body: ['Plus Jakarta Sans', 'sans-serif'],
       }
     },

@@ -676,11 +676,13 @@ app.use('/api', (req, res) => {
   res.status(404).json({ error: `Nie znaleziono trasy API: ${req.method} ${req.originalUrl}` });
 });
 
-// Start Server and Initialize DB Schema
-const server = app.listen(PORT, async () => {
-  console.log(`🐾 Backend API Łapki w Ciapki działa na porcie http://localhost:${PORT}`);
-  await initDatabaseSchema();
-});
+// Start Server locally if not running as serverless function
+if (!process.env.VERCEL) {
+  app.listen(PORT, async () => {
+    console.log(`🐾 Backend API Łapki w Ciapki działa na porcie http://localhost:${PORT}`);
+    await initDatabaseSchema();
+  });
+}
 
-// Keep process active
-setInterval(() => {}, 1000 * 60 * 60);
+export default app;
+export { app, initDatabaseSchema };

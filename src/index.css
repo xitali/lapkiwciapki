@@ -52,9 +52,9 @@
   --shadow-glow: 0 0 24px rgba(255, 112, 67, 0.28);
   --shadow-pop: 0 12px 30px rgba(255, 83, 118, 0.22);
   
-  /* Typography */
-  --font-heading: 'Fredoka', 'Quicksand', system-ui, sans-serif;
-  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  /* Typography - 100% Polish Diacritic Support (ą, ć, ę, ł, ń, ó, ś, ź, ż) */
+  --font-heading: 'Outfit', 'Nunito', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 }
 
 @layer base {
