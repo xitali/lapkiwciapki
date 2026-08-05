@@ -1,0 +1,419 @@
+{
+  "Strona Główna": {
+    "url": "http://lapkiwciapki.pl/",
+    "headings": [
+      "A może fotka twojego pupila w Łapki w Ciapki?"
+    ],
+    "paragraphs": [
+      "Przyjdź i sam zobacz! Wspólnymi siłami stworzyliśmy ściankę do zdjęć! Każdy może usiąść i zrobić sobie zdjęcie! Twój pupil? A może Ty?  Może Twój pupil + Ty?  Sam wybierasz, ścianka do zdjęć jest całkowicie darmowa, a sceneria zmienia się w zależności od pory roku i okazji.  Jeśli masz jakiś pomysł na sesję pomożemy Ci również przystroić ściankę według Twoich upodobań i okazji!  Psst... Ledy zmieniają kolory na... na jaki fotografowany lub fotogrant sobie zażyczy!",
+      "Łapki w Ciapki NIP:\n\n7922203494 REGON:\n\n543785259"
+    ],
+    "lists": [
+      "window.bk_cookie_warning_enabled = true;\n     \n\n\n    \n \n    @font-face {\n        font-display: block;\n        font-family: 'FontAwesome';\n        src: url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.woff2') format('woff2'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.woff') format('woff'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.ttf') format('truetype'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.svg') format('svg')\n    }\n \n\n              \n     \n(function () {\n    var fontCollections,\n        fontsToCache,\n        fallback = 1;\n\n    function loadFontsAsynchronously() {\n        if (!fallback) {\n            return;\n        }\n\n        for (var i = 0, j = fontCollections.length; i  \n\n    \n    \n\n\n document.documentElement.classList.remove('no-js'); \n     \n\n     \n\n        \n    \n                     \n \n     \n      \n        \n             \n                                                \n \n        \n \n             \n             \n                 \n             \n         \n     \n \n                                                                \n \n    \n                                                                                                                                                                                    \n \n\n     \n         Menu \n     \n\n \n\n         \n                            \n        \n        \n                 \n\n            \n                         Strona Główna",
+      "O Nas",
+      "Oferta sklepu",
+      "Wkrótce w ofercie sklepu",
+      "Dostawa do domu",
+      "Aktualne promocje",
+      "Social Media",
+      "Godziny otwarcia i lokalizacja",
+      "Kontakt"
+    ],
+    "images": [
+      "http://files.clickweb.home.pl/a4/35/a435bf7b-200a-4d7a-b2ce-183e07b0328a.png",
+      "http://files.clickweb.home.pl/2a/29/2a29fb55-aba6-4509-abdc-04205a267948.png"
+    ]
+  },
+  "O Nas": {
+    "url": "http://lapkiwciapki.pl/o-nas",
+    "headings": [
+      "O nas",
+      "Sonia, Leon, Lila",
+      "Safi",
+      "Rysiek",
+      "Mikuś",
+      "Queenie"
+    ],
+    "paragraphs": [
+      "Kto stoi za wyborem produktów w naszym sklepie? To nie tylko my, ludzie… To siedmioosobowy Zarząd ds. Testów i Jakości.  Poznajcie naszą zwierzęcą rodzinkę, dzięki której o zwierzętach wiemy (już prawie) wszystko…  Psi Zarząd - beagle  Sonia , dalmatyńczyk  Leon , owczarka  Safi , charcik  Lila  - to one odpowiadają za testowanie wytrzymałości legowisk, głośności piszczałek w zabawkach, testowania najróżniejszych gradacji karmy i atrakcyjności najdziwniejszych smaczków.   Końska komisja -  Mikuś  i  Queenie  - ich zadaniem jest wyglądanie majestatycznie, dopóki w pobliżu nie pojawi się latająca reklamówka. Wiemy już, że nie każdy kantar „działa”, nie każde sianko smakuje siankiem, i że za słodkiego smaczka można nauczyć się komend na zawołanie.   Inspektor  Rysiek  - to on zarządza nocną zmianą w domu, wykonując maratony na kołowrotku dokładnie wtedy, gdy my próbujemy zasnąć. Jego głównym zadaniem jest sprawdzanie, ile smakołyków zmieści się w jednym policzku.   Testujemy, sprawdzamy i wybieramy to, co najlepsze - dla nas i dla Waszych pupili.  Wiemy też, że zakupy są fajniejsze w towarzystwie! W naszym sklepie każde zwierzak będzie mile widziany!",
+      "Łapki w Ciapki NIP:\n\n7922203494 REGON:\n\n543785259  NUMER KONTAKTOWY:   515 661 510"
+    ],
+    "lists": [
+      "window.bk_cookie_warning_enabled = true;\n     \n\n\n    \n \n    @font-face {\n        font-display: block;\n        font-family: 'FontAwesome';\n        src: url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.woff2') format('woff2'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.woff') format('woff'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.ttf') format('truetype'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.svg') format('svg')\n    }\n \n\n              \n     \n(function () {\n    var fontCollections,\n        fontsToCache,\n        fallback = 1;\n\n    function loadFontsAsynchronously() {\n        if (!fallback) {\n            return;\n        }\n\n        for (var i = 0, j = fontCollections.length; i  \n\n    \n    \n\n\n document.documentElement.classList.remove('no-js'); \n     \n\n     \n\n        \n\n    \n                     \n \n     \n      \n        \n             \n                                                \n \n        \n \n             \n             \n                 \n             \n         \n     \n \n                                                                \n \n    \n                                                                                                                                                                                    \n \n\n     \n         Menu \n     \n\n \n\n         \n                            \n        \n        \n                 \n\n            \n                         Strona Główna",
+      "O Nas",
+      "Oferta sklepu",
+      "Wkrótce w ofercie sklepu",
+      "Dostawa do domu",
+      "Aktualne promocje",
+      "Social Media",
+      "Godziny otwarcia i lokalizacja",
+      "Kontakt"
+    ],
+    "images": [
+      "http://files.clickweb.home.pl/a4/35/a435bf7b-200a-4d7a-b2ce-183e07b0328a.png",
+      "http://files.clickweb.home.pl/87/92/87922ae7-6a37-4a4e-b3bd-e291d12885d5.jpeg",
+      "http://files.clickweb.home.pl/e8/a8/e8a8abbb-347e-43b7-a83b-9ced73d8b87e.jpeg",
+      "http://files.clickweb.home.pl/60/ef/60ef8175-4a16-473e-ad3f-972731748dc7.jpeg",
+      "http://files.clickweb.home.pl/e1/0b/e10ba289-fdf3-4f3a-a973-6840ce612605.jpeg",
+      "http://files.clickweb.home.pl/b2/dc/b2dce7ee-efe7-4c97-a535-cbecef7a109c.jpeg"
+    ]
+  },
+  "Oferta sklepu": {
+    "url": "http://lapkiwciapki.pl/oferta-sklepu",
+    "headings": [
+      "OFERTA SKLEPU",
+      "Dla psów:",
+      "Dla kotów:",
+      "Dla koni:",
+      "Dla gryzoni i królików:",
+      "Dla ptaków",
+      "Akwarystyka:",
+      "Gady i płazy:",
+      "Dlaczego warto wybrać nasz sklep?",
+      "Nasza oferta powstaje z myślą o odpowiedzialnej i świadomej opiece nad zwierzętami.&nbsp;",
+      "Zapewniamy dostęp do sprawdzonych marek, kompleksowy wybór produktów dla zwierząt oraz rzetelne wsparcie na każdym etapie zakupu.",
+      "Jeśli nie znalazłeś produktu, którego szukasz - zapytaj nas - chętnie pomożemy i sprawdzimy możliwości jego zamówienia."
+    ],
+    "paragraphs": [
+      "Nasz sklep zoologiczny to miejsce stworzone z myślą o najwyższych standardach opieki nad zwierzętami.",
+      "Oferujemy starannie dobrany asortyment, który łączy jakość, bezpieczeństwo i funkcjonalność, aby każdego dnia wspierać zdrowie, radość i komfort Twojego pupila!",
+      "karmy suche i mokre - naturalne, bytowe, dostosowane do wieku, specjalistyczne oraz weterynaryjne,",
+      "przysmaki treningowe, funkcjonalne oraz gryzaki naturalne,",
+      "zabawki, szarpaki oraz akcesoria do psich sportów",
+      "suplementy, oleje, witaminy oraz feromony,",
+      "miski metalowe, plastikowe, ceramiczne, poidła automatyczne i stojaki,",
+      "preparaty i akcesoria pielęgnacyjne, szampony i odżywki,",
+      "legowiska, budki, klatki kennelowe,",
+      "akcesoria spacerowe, smycze, linki, obroże, szelki, kagańce, haltery,",
+      "akcesoria podróżnicze, foteliki, pasy bezpieczeństwa i transportery,",
+      "ubranka sezonowe, swetry, kurtki, buty,",
+      "pieluchy, majtki, podkłady, dry-bedy,",
+      "preparaty spot-on spraye, obroże na pchły i kleszcze oraz tabletki na odrobaczenie.",
+      "Dostępne marki m.in.:",
+      "WIĘCEJ INFORMACJI WKRÓTCE",
+      "karmy suche i mokre - naturalne, bytowe, dostosowane do wieku, specjalistyczne oraz weterynaryjne,",
+      "przysmaki naturalne, zupki, sosy oraz polewy,",
+      "suplementy, oleje, witaminy, pasty oraz feromony,",
+      "miski metalowe, plastikowe, ceramiczne, poidła automatyczne i fontanny,",
+      "żwirki naturalne, bentonitowe, silikonowe, weterynaryjne,",
+      "kuwety otwarte, zamknięte, hop-in,",
+      "zabawki, drapaki, kartoniki,",
+      "budki i legowiska,",
+      "transportery i torby,",
+      "bezpieczne obroże, szelki i smycze,",
+      "akcesoria pielęgnacyjne, szampony i odżywki,",
+      "preparaty spot-on, spraye, obroże na pchły i kleszcze oraz tabletki na odrobaczenie.",
+      "Dostępne marki m.in.:",
+      "WIĘCEJ INFORMACJI WKRÓTCE",
+      "przysmaki naturalne, ciastka i granulaty,",
+      "pasze, sieczki i mieszanki uzupełniające,",
+      "suplementy, minerały, witaminy, oleje,",
+      "lizawki solne oraz funkcyjne,",
+      "akcesoria pielęgnacyjne, glinki, wcierki, żele,",
+      "szczotki, szampony i odżywki,",
+      "zabawki i piłki,",
+      "kantary, uwiązy, liny,",
+      "czapraki i nauszniki,",
+      "akcesoria do lonżowania,",
+      "baty i palcaty,",
+      "siatki na siano, żłoby i podstawki,",
+      "produkty do pielęgnacji wyrobów skórzanych,",
+      "akcesoria stajenne, szufelki, miarki.",
+      "Dostępne marki m.in.:",
+      "WIĘCEJ INFORMACJI WKRÓTCE",
+      "karmy pełnoporcjowe i uzupełniające,",
+      "przysmaki naturalne, suszone warzywa, owoce i gałązki,",
+      "bogaty wybór sianek i ziół,",
+      "podłoża naturalne, żwirki drewniane, kuwety, dry-bedy,",
+      "klatki i akcesoria do ich wyposażenia,",
+      "zabawki, kołowrotki, drabinki, domki i kryjówki,",
+      "Dostępne marki m.in.:",
+      "WIĘCEJ INFORMACJI WKRÓTCE",
+      "karmy pełnoporcjowe i ziarna,",
+      "klatki, woliery i ich wyposażenie,",
+      "kolby i przysmaki,",
+      "preparaty witaminowe,",
+      "żerdzie, zabawki, budki, baseny,",
+      "budki lęgowe,",
+      "transportery,",
+      "pokarmy dla ptaków wolnożyjących.",
+      "Dostępne marki m.in.:",
+      "WIĘCEJ INFORMACJI WKRÓTCE",
+      "pokarmy suche - płatki, granulaty i tabletki,",
+      "akwaria i akcesoria, zestawy startowe,",
+      "filtry, grzałki, napowietrzacze i oświetlenie,",
+      "dekoracje, podłoża, korzenie, liście,",
+      "substraty do wody,",
+      "Dostępne marki m.in.:",
+      "WIĘCEJ INFORMACJI WKRÓTCE",
+      "Dostępne marki m.in.:",
+      "WIĘCEJ INFORMACJI WKRÓTCE",
+      "Łapki w Ciapki NIP:\n\n7922203494 REGON:\n\n543785259  NUMER KONTAKTOWY:   515 661 510"
+    ],
+    "lists": [
+      "window.bk_cookie_warning_enabled = true;\n     \n\n\n    \n \n    @font-face {\n        font-display: block;\n        font-family: 'FontAwesome';\n        src: url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.woff2') format('woff2'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.woff') format('woff'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.ttf') format('truetype'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.svg') format('svg')\n    }\n \n\n              \n     \n(function () {\n    var fontCollections,\n        fontsToCache,\n        fallback = 1;\n\n    function loadFontsAsynchronously() {\n        if (!fallback) {\n            return;\n        }\n\n        for (var i = 0, j = fontCollections.length; i  \n\n    \n    \n\n\n document.documentElement.classList.remove('no-js'); \n     \n\n     \n\n        \n\n    \n                     \n \n     \n      \n        \n             \n                                                \n \n        \n \n             \n             \n                 \n             \n         \n     \n \n                                                                \n \n    \n                                                                                                                                                                                    \n \n\n     \n         Menu \n     \n\n \n\n         \n                            \n        \n        \n                 \n\n            \n                         Strona Główna",
+      "O Nas",
+      "Oferta sklepu",
+      "Wkrótce w ofercie sklepu",
+      "Dostawa do domu",
+      "Aktualne promocje",
+      "Social Media",
+      "Godziny otwarcia i lokalizacja",
+      "Kontakt",
+      "karmy suche i mokre - naturalne, bytowe, dostosowane do wieku, specjalistyczne oraz weterynaryjne,",
+      "przysmaki treningowe, funkcjonalne oraz gryzaki naturalne,",
+      "zabawki, szarpaki oraz akcesoria do psich sportów",
+      "suplementy, oleje, witaminy oraz feromony,",
+      "miski metalowe, plastikowe, ceramiczne, poidła automatyczne i stojaki,",
+      "preparaty i akcesoria pielęgnacyjne, szampony i odżywki,",
+      "legowiska, budki, klatki kennelowe,",
+      "akcesoria spacerowe, smycze, linki, obroże, szelki, kagańce, haltery,",
+      "akcesoria podróżnicze, foteliki, pasy bezpieczeństwa i transportery,",
+      "ubranka sezonowe, swetry, kurtki, buty,",
+      "pieluchy, majtki, podkłady, dry-bedy,",
+      "preparaty spot-on spraye, obroże na pchły i kleszcze oraz tabletki na odrobaczenie.",
+      "karmy suche i mokre - naturalne, bytowe, dostosowane do wieku, specjalistyczne oraz weterynaryjne,",
+      "przysmaki naturalne, zupki, sosy oraz polewy,",
+      "suplementy, oleje, witaminy, pasty oraz feromony,",
+      "miski metalowe, plastikowe, ceramiczne, poidła automatyczne i fontanny,",
+      "żwirki naturalne, bentonitowe, silikonowe, weterynaryjne,",
+      "kuwety otwarte, zamknięte, hop-in,",
+      "zabawki, drapaki, kartoniki,&nbsp;",
+      "budki i legowiska,",
+      "transportery i torby,&nbsp;",
+      "bezpieczne obroże, szelki i smycze,&nbsp;",
+      "akcesoria pielęgnacyjne, szampony i odżywki,",
+      "preparaty spot-on, spraye, obroże na pchły i kleszcze oraz tabletki na odrobaczenie.",
+      "przysmaki naturalne, ciastka i granulaty,",
+      "pasze, sieczki i mieszanki uzupełniające,",
+      "suplementy, minerały, witaminy, oleje,",
+      "lizawki solne oraz funkcyjne,",
+      "akcesoria pielęgnacyjne, glinki, wcierki, żele,",
+      "szczotki, szampony i odżywki,",
+      "zabawki i piłki,",
+      "kantary, uwiązy, liny,",
+      "czapraki i nauszniki,",
+      "akcesoria do lonżowania,",
+      "baty i palcaty,",
+      "siatki na siano, żłoby i podstawki,",
+      "produkty do pielęgnacji wyrobów skórzanych,",
+      "akcesoria stajenne, szufelki, miarki.",
+      "karmy pełnoporcjowe i uzupełniające,",
+      "przysmaki naturalne, suszone warzywa, owoce i gałązki,",
+      "bogaty wybór sianek i ziół,",
+      "podłoża naturalne, żwirki drewniane, kuwety, dry-bedy,",
+      "klatki i akcesoria do ich wyposażenia,",
+      "zabawki, kołowrotki, drabinki, domki i kryjówki,",
+      "preparaty i akcesoria do pielęgnacji,",
+      "bezpieczne transportery.",
+      "karmy pełnoporcjowe i ziarna,",
+      "klatki, woliery i ich wyposażenie,",
+      "kolby i przysmaki,",
+      "preparaty witaminowe,",
+      "żerdzie, zabawki, budki, baseny,",
+      "budki lęgowe,",
+      "transportery,",
+      "pokarmy dla ptaków wolnożyjących.",
+      "pokarmy suche - płatki, granulaty i tabletki,",
+      "akwaria i akcesoria, zestawy startowe,",
+      "filtry, grzałki, napowietrzacze i oświetlenie,",
+      "dekoracje, podłoża, korzenie, liście,",
+      "substraty do wody,",
+      "termometry, testy wody,",
+      "akcesoria do pielęgnacji akwarium.",
+      "pokarmy suche,",
+      "terraria i ich wyposażenie,",
+      "kryjówki, miski,",
+      "maty grzewcze,",
+      "podłoża, kokosy, torfy,",
+      "oświetlenie,",
+      "higrometry i termometry."
+    ],
+    "images": [
+      "http://files.clickweb.home.pl/a4/35/a435bf7b-200a-4d7a-b2ce-183e07b0328a.png",
+      "http://files.clickweb.home.pl/97/3f/973fbe8d-4150-4b48-a69e-3d0a192d13c7.jpeg"
+    ]
+  },
+  "Wkrótce w ofercie sklepu": {
+    "url": "http://lapkiwciapki.pl/wkr%C3%B3tce-w-ofercie-sklepu",
+    "headings": [
+      "Wkrótce w ofercie sklepu - czerwiec 2026:"
+    ],
+    "paragraphs": [
+      "Łapki w Ciapki NIP:\n\n7922203494 REGON:\n\n543785259  NUMER KONTAKTOWY:   515 661 510"
+    ],
+    "lists": [
+      "window.bk_cookie_warning_enabled = true;\n     \n\n\n    \n \n    @font-face {\n        font-display: block;\n        font-family: 'FontAwesome';\n        src: url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.woff2') format('woff2'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.woff') format('woff'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.ttf') format('truetype'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.svg') format('svg')\n    }\n \n\n              \n     \n(function () {\n    var fontCollections,\n        fontsToCache,\n        fallback = 1;\n\n    function loadFontsAsynchronously() {\n        if (!fallback) {\n            return;\n        }\n\n        for (var i = 0, j = fontCollections.length; i  \n\n    \n    \n\n\n document.documentElement.classList.remove('no-js'); \n     \n\n     \n\n        \n\n    \n                     \n \n     \n      \n        \n             \n                                                \n \n        \n \n             \n             \n                 \n             \n         \n     \n \n                                                                \n \n    \n                                                                                                                                                                                    \n \n\n     \n         Menu \n     \n\n \n\n         \n                            \n        \n        \n                 \n\n            \n                         Strona Główna",
+      "O Nas",
+      "Oferta sklepu",
+      "Wkrótce w ofercie sklepu",
+      "Dostawa do domu",
+      "Aktualne promocje",
+      "Social Media",
+      "Godziny otwarcia i lokalizacja",
+      "Kontakt",
+      "uzupełnienie szelek, obroży i smyczy w różnych wzorach i nadrukach (nowości!)",
+      "nowa amerykańska marka niezniszczalnych zabawek",
+      "nowe marki karm mokrych i suchych",
+      "akcesoria letnie dla zwierząt na upalne dni",
+      "uzupełnienie działu akwarystycznego i terrarystycznego"
+    ],
+    "images": [
+      "http://files.clickweb.home.pl/a4/35/a435bf7b-200a-4d7a-b2ce-183e07b0328a.png"
+    ]
+  },
+  "Dostawa do domu": {
+    "url": "http://lapkiwciapki.pl/dostawa-do-domu",
+    "headings": [
+      "Dostawa do domu? To takie proste."
+    ],
+    "paragraphs": [
+      "Zamówienie możesz złożyć w najprostszy dla siebie sposób:",
+      "Przygotujemy Twoje zamówienie i dostarczymy je tego samego dnia, prosto pod drzwi – szybko, wygodnie i bez stresu!",
+      "Skontaktuj się z nami i sprawdź jakie to proste!",
+      "Łapki w Ciapki NIP:\n\n7922203494 REGON:\n\n543785259  NUMER KONTAKTOWY:   515 661 510"
+    ],
+    "lists": [
+      "window.bk_cookie_warning_enabled = true;\n     \n\n\n    \n \n    @font-face {\n        font-display: block;\n        font-family: 'FontAwesome';\n        src: url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.woff2') format('woff2'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.woff') format('woff'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.ttf') format('truetype'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.svg') format('svg')\n    }\n \n\n              \n     \n(function () {\n    var fontCollections,\n        fontsToCache,\n        fallback = 1;\n\n    function loadFontsAsynchronously() {\n        if (!fallback) {\n            return;\n        }\n\n        for (var i = 0, j = fontCollections.length; i  \n\n    \n    \n\n\n document.documentElement.classList.remove('no-js'); \n     \n\n     \n\n        \n\n    \n                     \n \n     \n      \n        \n             \n                                                \n \n        \n \n             \n             \n                 \n             \n         \n     \n \n                                                                \n \n    \n                                                                                                                                                                                    \n \n\n     \n         Menu \n     \n\n \n\n         \n                            \n        \n        \n                 \n\n            \n                         Strona Główna",
+      "O Nas",
+      "Oferta sklepu",
+      "Wkrótce w ofercie sklepu",
+      "Dostawa do domu",
+      "Aktualne promocje",
+      "Social Media",
+      "Godziny otwarcia i lokalizacja",
+      "Kontakt",
+      "odwiedzając nasz  sklep stacjonarny ,",
+      "telefonicznie pod nr. tel.  515 661 510",
+      "przez wiadomość na  Facebooku  lub  Instagramie ."
+    ],
+    "images": [
+      "http://files.clickweb.home.pl/a4/35/a435bf7b-200a-4d7a-b2ce-183e07b0328a.png",
+      "http://files.clickweb.home.pl/0f/ff/0fff09fa-3c96-45cd-9d88-a9ebc0b20ef0.png"
+    ]
+  },
+  "Aktualne promocje": {
+    "url": "http://lapkiwciapki.pl/aktualne-promocje",
+    "headings": [
+      "Nowe promocje wkrótce..."
+    ],
+    "paragraphs": [
+      "Łapki w Ciapki NIP:\n\n7922203494 REGON:\n\n543785259  NUMER KONTAKTOWY:   515 661 510"
+    ],
+    "lists": [
+      "window.bk_cookie_warning_enabled = true;\n     \n\n\n    \n \n    @font-face {\n        font-display: block;\n        font-family: 'FontAwesome';\n        src: url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.woff2') format('woff2'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.woff') format('woff'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.ttf') format('truetype'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.svg') format('svg')\n    }\n \n\n              \n     \n(function () {\n    var fontCollections,\n        fontsToCache,\n        fallback = 1;\n\n    function loadFontsAsynchronously() {\n        if (!fallback) {\n            return;\n        }\n\n        for (var i = 0, j = fontCollections.length; i  \n\n    \n    \n\n\n document.documentElement.classList.remove('no-js'); \n     \n\n     \n\n        \n\n    \n                     \n \n     \n      \n        \n             \n                                                \n \n        \n \n             \n             \n                 \n             \n         \n     \n \n                                                                \n \n    \n                                                                                                                                                                                    \n \n\n     \n         Menu \n     \n\n \n\n         \n                            \n        \n        \n                 \n\n            \n                         Strona Główna",
+      "O Nas",
+      "Oferta sklepu",
+      "Wkrótce w ofercie sklepu",
+      "Dostawa do domu",
+      "Aktualne promocje",
+      "Social Media",
+      "Godziny otwarcia i lokalizacja",
+      "Kontakt"
+    ],
+    "images": [
+      "http://files.clickweb.home.pl/a4/35/a435bf7b-200a-4d7a-b2ce-183e07b0328a.png"
+    ]
+  },
+  "Social Media": {
+    "url": "http://lapkiwciapki.pl/social-media",
+    "headings": [
+      "Odwiedź Nas na:"
+    ],
+    "paragraphs": [
+      "Łapki w Ciapki NIP:\n\n7922203494 REGON:\n\n543785259  NUMER KONTAKTOWY:   515 661 510"
+    ],
+    "lists": [
+      "window.bk_cookie_warning_enabled = true;\n     \n\n\n    \n \n    @font-face {\n        font-display: block;\n        font-family: 'FontAwesome';\n        src: url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.woff2') format('woff2'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.woff') format('woff'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.ttf') format('truetype'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.svg') format('svg')\n    }\n \n\n              \n     \n(function () {\n    var fontCollections,\n        fontsToCache,\n        fallback = 1;\n\n    function loadFontsAsynchronously() {\n        if (!fallback) {\n            return;\n        }\n\n        for (var i = 0, j = fontCollections.length; i  \n\n    \n    \n\n\n document.documentElement.classList.remove('no-js'); \n     \n\n     \n\n        \n\n    \n                     \n \n     \n      \n        \n             \n                                                \n \n        \n \n             \n             \n                 \n             \n         \n     \n \n                                                                \n \n    \n                                                                                                                                                                                    \n \n\n     \n         Menu \n     \n\n \n\n         \n                            \n        \n        \n                 \n\n            \n                         Strona Główna",
+      "O Nas",
+      "Oferta sklepu",
+      "Wkrótce w ofercie sklepu",
+      "Dostawa do domu",
+      "Aktualne promocje",
+      "Social Media",
+      "Godziny otwarcia i lokalizacja",
+      "Kontakt",
+      "Facebook",
+      "Instagram",
+      "TikTok"
+    ],
+    "images": [
+      "http://files.clickweb.home.pl/a4/35/a435bf7b-200a-4d7a-b2ce-183e07b0328a.png"
+    ]
+  },
+  "Godziny otwarcia i lokalizacja": {
+    "url": "http://lapkiwciapki.pl/godziny-otwarcia-i-lokalizacja",
+    "headings": [],
+    "paragraphs": [
+      "Jarosław, ul. Pruchnicka 1BB (między dworcem PKP i PKS)",
+      "37-500",
+      "Łapki w Ciapki NIP:\n\n7922203494 REGON:\n\n543785259  NUMER KONTAKTOWY:   515 661 510"
+    ],
+    "lists": [
+      "window.bk_cookie_warning_enabled = true;\n     \n\n\n    \n \n    @font-face {\n        font-display: block;\n        font-family: 'FontAwesome';\n        src: url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.woff2') format('woff2'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.woff') format('woff'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.ttf') format('truetype'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.svg') format('svg')\n    }\n \n\n              \n     \n(function () {\n    var fontCollections,\n        fontsToCache,\n        fallback = 1;\n\n    function loadFontsAsynchronously() {\n        if (!fallback) {\n            return;\n        }\n\n        for (var i = 0, j = fontCollections.length; i  \n\n    \n    \n\n\n document.documentElement.classList.remove('no-js'); \n     \n\n     \n\n        \n\n    \n                     \n \n     \n      \n        \n             \n                                                \n \n        \n \n             \n             \n                 \n             \n         \n     \n \n                                                                \n \n    \n                                                                                                                                                                                    \n \n\n     \n         Menu \n     \n\n \n\n         \n                            \n        \n        \n                 \n\n            \n                         Strona Główna",
+      "O Nas",
+      "Oferta sklepu",
+      "Wkrótce w ofercie sklepu",
+      "Dostawa do domu",
+      "Aktualne promocje",
+      "Social Media",
+      "Godziny otwarcia i lokalizacja",
+      "Kontakt",
+      "Poniedziałek&nbsp; - Piątek  9:00 - 19:00",
+      "Sobota  9:00 - 16:00",
+      "Niedziela handlowa&nbsp; 12:00 - 16:00"
+    ],
+    "images": [
+      "http://files.clickweb.home.pl/a4/35/a435bf7b-200a-4d7a-b2ce-183e07b0328a.png"
+    ]
+  },
+  "Kontakt": {
+    "url": "http://lapkiwciapki.pl/kontakt",
+    "headings": [
+      "Skontaktuj się z nami"
+    ],
+    "paragraphs": [
+      "Pruchnicka 1BB",
+      "37-500",
+      "Polska",
+      "Łapki w Ciapki NIP:\n\n7922203494 REGON:\n\n543785259  NUMER KONTAKTOWY:   515 661 510"
+    ],
+    "lists": [
+      "window.bk_cookie_warning_enabled = true;\n     \n\n\n    \n \n    @font-face {\n        font-display: block;\n        font-family: 'FontAwesome';\n        src: url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.woff2') format('woff2'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.woff') format('woff'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.ttf') format('truetype'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.svg') format('svg')\n    }\n \n\n              \n     \n(function () {\n    var fontCollections,\n        fontsToCache,\n        fallback = 1;\n\n    function loadFontsAsynchronously() {\n        if (!fallback) {\n            return;\n        }\n\n        for (var i = 0, j = fontCollections.length; i  \n\n    \n    \n\n\n document.documentElement.classList.remove('no-js'); \n     \n\n     \n\n        \n\n    \n                     \n \n     \n      \n        \n             \n                                                \n \n        \n \n             \n             \n                 \n             \n         \n     \n \n                                                                \n \n    \n                                                                                                                                                                                    \n \n\n     \n         Menu \n     \n\n \n\n         \n                            \n        \n        \n                 \n\n            \n                         Strona Główna",
+      "O Nas",
+      "Oferta sklepu",
+      "Wkrótce w ofercie sklepu",
+      "Dostawa do domu",
+      "Aktualne promocje",
+      "Social Media",
+      "Godziny otwarcia i lokalizacja",
+      "Kontakt"
+    ],
+    "images": [
+      "http://files.clickweb.home.pl/a4/35/a435bf7b-200a-4d7a-b2ce-183e07b0328a.png"
+    ]
+  },
+  "Polityka Cookie": {
+    "url": "http://lapkiwciapki.pl/polityka-cookie",
+    "headings": [
+      "Regulamin"
+    ],
+    "paragraphs": [
+      "Łapki w Ciapki NIP:\n\n7922203494 REGON:\n\n543785259  NUMER KONTAKTOWY:   515 661 510"
+    ],
+    "lists": [
+      "window.bk_cookie_warning_enabled = true;\n     \n\n\n    \n \n    @font-face {\n        font-display: block;\n        font-family: 'FontAwesome';\n        src: url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.woff2') format('woff2'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.woff') format('woff'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.ttf') format('truetype'),\n             url('//55b558c7-resources.clickweb.home.pl/4b554a29f3/app-fonts/FontAwesome.svg') format('svg')\n    }\n \n\n              \n     \n(function () {\n    var fontCollections,\n        fontsToCache,\n        fallback = 1;\n\n    function loadFontsAsynchronously() {\n        if (!fallback) {\n            return;\n        }\n\n        for (var i = 0, j = fontCollections.length; i  \n\n    \n    \n\n\n document.documentElement.classList.remove('no-js'); \n     \n\n     \n\n        \n\n    \n                     \n \n     \n      \n        \n             \n                                                \n \n        \n \n             \n             \n                 \n             \n         \n     \n \n                                                                \n \n    \n                                                                                                                                                                                    \n \n\n     \n         Menu \n     \n\n \n\n         \n                            \n        \n        \n                 \n\n            \n                         Strona Główna",
+      "O Nas",
+      "Oferta sklepu",
+      "Wkrótce w ofercie sklepu",
+      "Dostawa do domu",
+      "Aktualne promocje",
+      "Social Media",
+      "Godziny otwarcia i lokalizacja",
+      "Kontakt"
+    ],
+    "images": [
+      "http://files.clickweb.home.pl/a4/35/a435bf7b-200a-4d7a-b2ce-183e07b0328a.png"
+    ]
+  }
+}
