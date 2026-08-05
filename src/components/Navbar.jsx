@@ -139,19 +139,19 @@ export default function Navbar({
       >
         <div className="max-w-6xl mx-auto px-4 flex items-center justify-between gap-3">
           
-          {/* Brand Logo - Prominent, Crisp & Large */}
+          {/* Brand Logo - 2X Larger Iconic Overhanging Badge */}
           <button
             onClick={() => handleNav('home')}
-            className="flex items-center gap-3 text-left group focus:outline-none flex-shrink-0"
+            className="flex items-center gap-3 text-left group focus:outline-none flex-shrink-0 relative py-1"
           >
-            <div className="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-white border-2 border-orange-200/90 shadow-sm flex items-center justify-center p-1 group-hover:scale-105 group-hover:border-orange-400 group-hover:shadow-md transition-all duration-200">
+            <div className="w-16 h-16 sm:w-20 sm:h-20 md:w-24 md:h-24 rounded-2xl md:rounded-3xl bg-white border-4 border-white shadow-xl ring-2 ring-orange-300/80 flex items-center justify-center p-1.5 group-hover:scale-105 group-hover:ring-orange-500 group-hover:shadow-2xl transition-all duration-300 transform -my-2 md:-my-3 z-50">
               <img
                 src="/assets/original/logo.png"
-                alt="Logo Łapki w Ciapki"
-                className="w-full h-full object-contain"
+                alt="Logo Łapki w Ciapki Jarosław"
+                className="w-full h-full object-contain drop-shadow-xs"
               />
             </div>
-            <div>
+            <div className="hidden sm:flex flex-col">
               <div className="flex items-center gap-1.5 leading-none">
                 <span className="font-heading font-black text-lg md:text-xl text-slate-900 tracking-tight group-hover:text-orange-600 transition-colors">
                   Łapki w Ciapki
@@ -160,7 +160,8 @@ export default function Navbar({
                   JAROSŁAW
                 </span>
               </div>
-              <p className="text-[11px] text-slate-500 font-semibold mt-0.5">
+              <p className="text-[11px] text-slate-500 font-bold mt-1 flex items-center gap-1">
+                <span className="w-1.5 h-1.5 rounded-full bg-orange-500"></span>
                 Sklep Zoologiczny • Pruchnicka 1BB
               </p>
             </div>
