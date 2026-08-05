@@ -48,11 +48,11 @@ export default function CatalogPage({ onOpenCart, onOpenQuiz, onAddToCart, onQui
               </div>
             </div>
           </div>
-          <div className="rounded-2xl overflow-hidden shadow-lg border-4 border-white max-h-72">
+          <div className="rounded-2xl overflow-hidden shadow-lg border-4 border-white bg-white p-6 flex items-center justify-center min-h-[220px] max-h-72">
             <img
-              src="/assets/original/store_shelves.jpg"
-              alt="Regały w sklepie Łapki w Ciapki w Jarosławiu"
-              className="w-full h-full object-cover"
+              src="/assets/original/logo.png"
+              alt="Sklep Zoologiczny Łapki w Ciapki w Jarosławiu"
+              className="w-full h-full max-h-56 object-contain drop-shadow-xs"
             />
           </div>
         </div>

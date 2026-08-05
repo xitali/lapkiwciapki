@@ -144,7 +144,7 @@ export default function Navbar({
             onClick={() => handleNav('home')}
             className="flex items-center gap-3 text-left group focus:outline-none flex-shrink-0 relative py-1"
           >
-            <div className="w-16 h-16 sm:w-20 sm:h-20 md:w-24 md:h-24 rounded-2xl md:rounded-3xl bg-white border-4 border-white shadow-xl ring-2 ring-orange-300/80 flex items-center justify-center p-1.5 group-hover:scale-105 group-hover:ring-orange-500 group-hover:shadow-2xl transition-all duration-300 transform -my-2 md:-my-3 z-50">
+            <div className="h-16 sm:h-20 md:h-22 w-auto aspect-[10/7] rounded-2xl md:rounded-3xl bg-white border-4 border-white shadow-xl ring-2 ring-orange-300/80 flex items-center justify-center p-1.5 group-hover:scale-105 group-hover:ring-orange-500 group-hover:shadow-2xl transition-all duration-300 transform -my-2 md:-my-3 z-50">
               <img
                 src="/assets/original/logo.png"
                 alt="Logo Łapki w Ciapki Jarosław"
