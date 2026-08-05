@@ -139,12 +139,12 @@ export default function Navbar({
       >
         <div className="max-w-6xl mx-auto px-4 flex items-center justify-between gap-3">
           
-          {/* Brand Logo - Crisp & Compact */}
+          {/* Brand Logo - Prominent, Crisp & Large */}
           <button
             onClick={() => handleNav('home')}
-            className="flex items-center gap-2 text-left group focus:outline-none flex-shrink-0"
+            className="flex items-center gap-3 text-left group focus:outline-none flex-shrink-0"
           >
-            <div className="w-9 h-9 rounded-xl bg-orange-50 border border-orange-200 flex items-center justify-center p-1 group-hover:scale-105 transition">
+            <div className="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-white border-2 border-orange-200/90 shadow-sm flex items-center justify-center p-1 group-hover:scale-105 group-hover:border-orange-400 group-hover:shadow-md transition-all duration-200">
               <img
                 src="/assets/original/logo.png"
                 alt="Logo Łapki w Ciapki"
@@ -153,14 +153,14 @@ export default function Navbar({
             </div>
             <div>
               <div className="flex items-center gap-1.5 leading-none">
-                <span className="font-heading font-black text-base md:text-lg text-slate-900 tracking-tight">
+                <span className="font-heading font-black text-lg md:text-xl text-slate-900 tracking-tight group-hover:text-orange-600 transition-colors">
                   Łapki w Ciapki
                 </span>
-                <span className="text-[9px] bg-orange-500 text-white font-black px-1.5 py-0.2 rounded tracking-wider">
+                <span className="text-[9px] bg-orange-500 text-white font-black px-1.5 py-0.5 rounded tracking-wider shadow-xs">
                   JAROSŁAW
                 </span>
               </div>
-              <p className="text-[10px] text-slate-500 font-medium">
+              <p className="text-[11px] text-slate-500 font-semibold mt-0.5">
                 Sklep Zoologiczny • Pruchnicka 1BB
               </p>
             </div>
