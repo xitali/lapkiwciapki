@@ -5,7 +5,6 @@ import { initialProducts, initialCategories } from './seed.js';
 
 const app = express();
 const PORT = process.env.PORT || 3001;
-const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'lapki2026';
 
 app.use(cors());
 app.use(express.json());
@@ -422,12 +421,13 @@ app.delete('/api/coming-soon/:id', async (req, res) => {
 
 // Admin Endpoints
 app.post('/api/admin/login', (req, res) => {
-  const { password } = req.body || {};
+  const { username, password } = req.body || {};
+  const cleanUsername = (username || '').trim().toLowerCase();
   const cleanPassword = (password || '').trim();
-  if (cleanPassword === ADMIN_PASSWORD || cleanPassword === 'lapki2026') {
+  if (cleanUsername === 'admin' && cleanPassword === 'password1234') {
     res.json({ success: true, token: 'admin-auth-session-lapki-2026' });
   } else {
-    res.status(401).json({ error: 'Nieprawidłowe hasło administratora' });
+    res.status(401).json({ error: 'Nieprawidłowy użytkownik lub hasło' });
   }
 });
 
