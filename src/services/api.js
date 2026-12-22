@@ -159,21 +159,22 @@ export const api = {
   },
 
   // --- ADMIN METHODS ---
-  async adminLogin(password) {
+  async adminLogin(username, password) {
+    const cleanUsername = (username || '').trim().toLowerCase();
     const cleanPassword = (password || '').trim();
     try {
       return await safeJsonFetch('/api/admin/login', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ password: cleanPassword })
+        body: JSON.stringify({ username: cleanUsername, password: cleanPassword })
       });
     } catch (error) {
       console.warn('Weryfikacja logowania admina (fallback):', error.message);
-      if (cleanPassword === 'lapki2026') {
+      if (cleanUsername === 'admin' && cleanPassword === 'password1234') {
         sessionStorage.setItem('lapki_admin_auth', 'true');
         return { success: true, token: 'admin-auth-session-lapki-2026', offline: true };
       }
-      throw new Error(error.message || 'Nieprawidłowe hasło administratora');
+      throw new Error(error.message || 'Nieprawidłowy użytkownik lub hasło');
     }
   },
 
