@@ -34,6 +34,7 @@ export default function AdminPage({ onNavigate }) {
   const [isAuthenticated, setIsAuthenticated] = useState(() => {
     return sessionStorage.getItem('lapki_admin_auth') === 'true';
   });
+  const [username, setUsername] = useState('');
   const [password, setPassword] = useState('');
   const [authError, setAuthError] = useState('');
 
@@ -83,7 +84,7 @@ export default function AdminPage({ onNavigate }) {
     e.preventDefault();
     setAuthError('');
     try {
-      await api.adminLogin(password);
+      await api.adminLogin(username, password);
       setIsAuthenticated(true);
       sessionStorage.setItem('lapki_admin_auth', 'true');
       playSuccessSound();
@@ -95,6 +96,7 @@ export default function AdminPage({ onNavigate }) {
   const handleLogout = () => {
     setIsAuthenticated(false);
     sessionStorage.removeItem('lapki_admin_auth');
+    setUsername('');
     setPassword('');
   };
 
@@ -313,7 +315,7 @@ export default function AdminPage({ onNavigate }) {
           <div className="space-y-2">
             <h2 className="text-2xl font-black text-slate-900">Panel Administratora & POS</h2>
             <p className="text-xs text-slate-500">
-              Wprowadź hasło dostępu, aby obsługiwać kasę punktów lojalnościowych, zamówienia i bazę danych.
+              Wprowadź dane logowania, aby obsługiwać kasę punktów lojalnościowych, zamówienia i bazę danych.
             </p>
           </div>
 
@@ -326,6 +328,19 @@ export default function AdminPage({ onNavigate }) {
           <form onSubmit={handleLogin} className="space-y-4 text-left">
             <div>
               <label className="block text-xs font-bold text-slate-700 mb-1">
+                Użytkownik
+              </label>
+              <input
+                type="text"
+                required
+                value={username}
+                onChange={(e) => setUsername(e.target.value)}
+                placeholder="admin"
+                className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-orange-500 text-sm"
+              />
+            </div>
+            <div>
+              <label className="block text-xs font-bold text-slate-700 mb-1">
                 Hasło Administratora
               </label>
               <input
@@ -333,7 +348,7 @@ export default function AdminPage({ onNavigate }) {
                 required
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
-                placeholder="Wpisz hasło (np. lapki2026)"
+                placeholder="password1234"
                 className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-orange-500 text-sm"
               />
             </div>
@@ -344,6 +359,9 @@ export default function AdminPage({ onNavigate }) {
             >
               <Unlock size={16} /> Zaloguj do Panelu & Kasy POS
             </button>
+            <p className="text-center text-xs text-slate-500">
+              Konto testowe: admin / password1234
+            </p>
           </form>
         </div>
       </div>
